@@ -1,0 +1,53 @@
+{
+  "mode": "demo",
+  "max_chars": 1200,
+  "page_statuses": {
+    "accepted": 2,
+    "partial": 1,
+    "excluded": 2
+  },
+  "unique_chunks": 5,
+  "source_occurrences": 8,
+  "rejected_blocks": 1,
+  "pages": [
+    {
+      "observation": 1,
+      "source_url": "https://docs.example.test/guide",
+      "captured_at": "2026-12-23T00:00:00Z",
+      "status": "accepted",
+      "chunks": 3,
+      "rejected_blocks": 0
+    },
+    {
+      "observation": 2,
+      "source_url": "https://mirror.example.test/guide",
+      "captured_at": "2026-12-23T00:00:00Z",
+      "status": "accepted",
+      "chunks": 3,
+      "rejected_blocks": 0
+    },
+    {
+      "observation": 3,
+      "source_url": "https://docs.example.test/payload",
+      "captured_at": "2026-12-23T00:00:00Z",
+      "status": "partial",
+      "chunks": 2,
+      "rejected_blocks": 1
+    },
+    {
+      "observation": 4,
+      "source_url": "https://docs.example.test/empty",
+      "captured_at": "2026-12-23T00:00:00Z",
+      "status": "excluded",
+      "reason": "empty_content"
+    },
+    {
+      "observation": 5,
+      "source_url": "https://docs.example.test/failed",
+      "captured_at": "2026-12-23T00:00:00Z",
+      "status": "excluded",
+      "reason": "unaccepted_observation"
+    }
+  ],
+  "scope": "ATX headings, paragraphs and top-level fenced blocks; characters are not model tokens."
+}

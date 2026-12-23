@@ -1,0 +1,1 @@
+{"observation": 3, "source_url": "https://docs.example.test/payload", "captured_at": "2026-12-23T00:00:00Z", "reason": "atomic_block_too_large", "start_line": 3, "end_line": 5, "characters": 1513, "heading_path": ["Fictional Payload"]}

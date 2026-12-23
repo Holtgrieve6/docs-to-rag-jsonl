@@ -1,0 +1,49 @@
+{
+  "mode": "demo",
+  "pages": [
+    {
+      "captured_at": "2026-12-23T00:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "source_url": "https://docs.example.test/guide",
+      "path": "guide.md"
+    },
+    {
+      "captured_at": "2026-12-23T00:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "source_url": "https://mirror.example.test/guide",
+      "path": "guide.md"
+    },
+    {
+      "captured_at": "2026-12-23T00:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "source_url": "https://docs.example.test/payload",
+      "path": "large.md"
+    },
+    {
+      "captured_at": "2026-12-23T00:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "source_url": "https://docs.example.test/empty",
+      "path": "empty.md"
+    },
+    {
+      "captured_at": "2026-12-23T00:00:00Z",
+      "status": "failed",
+      "success": false,
+      "http_status": 503,
+      "truncated": false,
+      "source_url": "https://docs.example.test/failed"
+    }
+  ]
+}

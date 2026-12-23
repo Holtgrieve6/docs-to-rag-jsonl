@@ -1,0 +1,11 @@
+{
+  "name": "docs-to-rag-jsonl",
+  "description": "Prepare documentation for RAG with heading-aware JSONL chunks, source line ranges, exact deduplication and an inspectable quality report.",
+  "topics": [
+    "rag",
+    "markdown",
+    "jsonl",
+    "python",
+    "data-quality"
+  ]
+}
